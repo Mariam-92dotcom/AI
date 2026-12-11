@@ -27,4 +27,3 @@ result= requests.put("https://jsonplaceholder.typicode.com/users/3",json=update)
 print(result.status_code)
 print(result.text)
 print(result.json())
-
